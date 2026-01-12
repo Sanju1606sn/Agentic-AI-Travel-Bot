@@ -20,8 +20,3 @@ An **AI-powered multi-agent system** that plans personalized travel itineraries 
 - Google Generative AI API  
 - ChromaDB  
 
-## ▶️ Usage
-```bash
-git clone https://github.com/TrivikramUmanath/Agentic-AI-Travel-Bot.git
-cd Agentic-AI-Travel-Bot
-jupyter notebook
